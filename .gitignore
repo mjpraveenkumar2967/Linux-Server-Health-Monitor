@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Environment secrets
+.env
+
+# Generated health reports
+reports/
+
+# Test and coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
